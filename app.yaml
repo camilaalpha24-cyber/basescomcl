@@ -1,0 +1,4 @@
+kind: wasmer.io/App.v0
+name: basescomcl
+owner: camilaalpha24-cyber
+package: .
